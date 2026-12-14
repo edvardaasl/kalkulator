@@ -25,7 +25,7 @@ while igjen == "ja":
     elif valgt == 4:
         if tall2 == 0:
             print("du kan ikke dele på 0")
-            continue
+            continue # fortsetter til starten av while-løkken
         else:
             tegn = "/"
             resultat = tall / tall2
@@ -37,11 +37,11 @@ while igjen == "ja":
         resultat = tall2 * tall / 100
     else:
         print("ugyldig valg")
-        continue
-
+        continue # fortsetter til starten av while-løkken
+    # priner ut regnestykket og legger det til i historikken:
     regnestykke = str(tall) + " " + tegn + " " + str(tall2) + " = " + str(resultat)
     print(regnestykke)
-    historikk.append(regnestykke)
+    historikk.append(regnestykke) # legger regnestykket til i historikken
 
     # meny for å fortsette med svaret, starte med nytt tall, vise historikk, tømme historikk eller avslutte:
     ferdig_med_meny = False
